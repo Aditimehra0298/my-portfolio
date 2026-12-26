@@ -4,7 +4,8 @@ A Next.js portfolio featuring selected, documented GitHub projects.
 
 ## Features
 
-- Fetches owned public and, with a token, private repositories
+- Fetches owned public repositories (private ones are never written to the data file)
+- 3D "How I work" scroll journey and a 3D map of all public projects
 - Uses README summaries when GitHub descriptions are missing and skips empty repositories
 - Highlights a curated selection of public projects instead of listing every repository
 - Displays repository descriptions, languages, topics, and demo links
@@ -20,8 +21,8 @@ npm run sync
 npm run dev
 ```
 
-For public repositories only, no token is required. To include private repositories, create a fine-grained GitHub personal access token with read access to repository metadata and contents, then set `GITHUB_TOKEN` in `.env.local`.
+No token is required. You can set `GITHUB_TOKEN` in `.env.local` to raise the GitHub API rate limit; private repositories are still left out.
 
 ## Deployment
 
-Run `npm run build`, set `GITHUB_TOKEN` and `GITHUB_USERNAME` as environment variables if private repositories are needed, and deploy the generated Next.js app to your preferred host.
+Run `npm run build`, set `GITHUB_TOKEN` and `GITHUB_USERNAME` as environment variables if you want a higher API rate limit, and deploy the generated Next.js app to your preferred host.

@@ -1,7 +1,12 @@
 import repositoryData from "@/data/repositories.json";
 import Image from "next/image";
 import HeroScene from "./HeroScene";
+import HowIWork from "./HowIWork";
 import ProjectGallery from "./ProjectGallery";
+import ProjectUniverse from "./ProjectUniverse";
+import SiteBackground from "./SiteBackground";
+import SkillSphere from "./SkillSphere";
+import TiltEffect from "./TiltEffect";
 
 const selectedRepositoryNames = [
   "customer-churn-prediction",
@@ -123,9 +128,25 @@ const selectedRepositories = selectedRepositoryNames.flatMap((name) => {
   return project ? [project] : [];
 });
 
+// Template README text that says nothing about the project.
+const boilerplate = /^(if you are developing a production application|this is a next\.js project bootstrapped|this project has been optimized for smooth video)/i;
+
+// Only public repositories are ever sent to the browser.
+const universeProjects = repositoryData.projects
+  .filter((repository) => repository.visibility === "public")
+  .map(({ name, description, url, homepage, language }) => ({
+    name,
+    url,
+    homepage,
+    language: language ?? "Other",
+    description: description && !boilerplate.test(description) ? description : null,
+  }));
+
 export default function Home() {
   return (
     <main>
+      <SiteBackground />
+      <TiltEffect />
       <header className="site-header">
         <a className="wordmark" href="#" aria-label="Aditi Mehra, home">
           <span className="wordmark-mark">a.</span>
@@ -133,8 +154,9 @@ export default function Home() {
         </a>
         <nav aria-label="Main navigation">
           <a href="#about">About</a>
+          <a href="#process">How I work</a>
           <a href="#featured">AI projects</a>
-          <a href="#work">Repositories</a>
+          <a href="#universe">All projects</a>
           <a href={`https://github.com/${repositoryData.username}`} target="_blank" rel="noreferrer">
             GitHub <span aria-hidden="true">↗</span>
           </a>
@@ -183,7 +205,7 @@ export default function Home() {
           </div>
           <span className="art-coordinate">MOHALI · INDIA</span>
         </div>
-        <a className="scroll-cue" href="#work" aria-label="Scroll to selected work">
+        <a className="scroll-cue" href="#process" aria-label="Scroll to how I work">
           <span /> Scroll to explore
         </a>
       </section>
@@ -222,6 +244,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <HowIWork />
 
       <section className="projects featured-section" id="featured" aria-label="Featured AI projects">
         <div className="section-heading">
@@ -284,6 +308,8 @@ export default function Home() {
           <p className="eyebrow">Tools of the trade</p>
           <h2 id="skills-title">Technical skills<span className="heading-period">.</span></h2>
         </div>
+        <div>
+        <SkillSphere skills={skillGroups.flatMap((group) => group.skills)} />
         <div className="skills-grid">
           {skillGroups.map((group) => (
             <article className="skill-group" key={group.name}>
@@ -293,6 +319,7 @@ export default function Home() {
               </div>
             </article>
           ))}
+        </div>
         </div>
       </section>
 
@@ -345,6 +372,17 @@ export default function Home() {
           </p>
         </div>
         <ProjectGallery projects={selectedRepositories} />
+      </section>
+
+      <section className="projects universe-section" id="universe" aria-labelledby="universe-title">
+        <div className="section-heading">
+          <div>
+            <p className="eyebrow">Everything public</p>
+            <h2 id="universe-title">Project universe<span className="heading-period">.</span></h2>
+          </div>
+          <p className="section-note">Every public repository in one 3D view, coloured by main language.</p>
+        </div>
+        <ProjectUniverse projects={universeProjects} />
       </section>
 
       <footer className="site-footer">
