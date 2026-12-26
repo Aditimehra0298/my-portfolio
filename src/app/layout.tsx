@@ -3,9 +3,9 @@ import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Aditi Mehra — Developer & Creative Technologist",
+  title: "Aditi Mehra — AI Engineer & Machine Learning",
   description:
-    "Developer and curious creative technologist building thoughtful digital products and playful experiments.",
+    "Aditi Mehra is an AI engineer working across machine learning, generative AI, LLM applications, backend development, and intelligent automation.",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
