@@ -5,6 +5,7 @@ A Next.js portfolio that automatically showcases GitHub repositories.
 ## Features
 
 - Fetches owned public and, with a token, private repositories
+- Includes repositories without descriptions and skips empty repositories
 - Displays repository descriptions, languages, topics, and demo links
 - Includes search and responsive project cards
 - Syncs daily and on pushes through GitHub Actions

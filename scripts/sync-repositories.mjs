@@ -42,6 +42,7 @@ const repositories = await fetchRepositories();
 const projects = repositories
   .filter((repo) => repo.owner?.login?.toLowerCase() === username.toLowerCase())
   .filter((repo) => !excluded.has(repo.name))
+  .filter((repo) => repo.size > 0)
   .map((repo) => ({
     name: repo.name,
     description: repo.description,
