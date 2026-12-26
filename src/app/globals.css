@@ -596,3 +596,71 @@ main {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ---------- How I work: scroll-driven 3D journey ---------- */
+.process { height: 480vh; border-bottom: 1px solid var(--line); }
+.process-sticky { position: sticky; top: 0; height: 100vh; height: 100svh; min-height: 560px; overflow: hidden; }
+.process-canvas { position: absolute; inset: 0 calc(50% - 50vw); }
+.process-canvas canvas { display: block; width: 100%; height: 100%; }
+.process-head { position: absolute; top: 48px; left: 0; pointer-events: none; }
+.process-head h2 { margin: 14px 0 0; font-family: var(--serif); font-size: clamp(2.6rem, 5vw, 4.2rem); font-weight: 400; letter-spacing: -0.06em; }
+.process-cards { position: absolute; top: 50%; left: 0; width: min(390px, 100%); }
+.process-card {
+  position: absolute; top: -90px; width: 100%;
+  border: 1px solid var(--line); background: rgba(23, 26, 21, 0.88); backdrop-filter: blur(10px);
+  padding: 25px; opacity: 0; visibility: hidden; transform: translateY(24px);
+  transition: opacity 350ms ease, transform 350ms ease, visibility 350ms;
+}
+.process-card.is-active { opacity: 1; visibility: visible; transform: none; }
+.process-step { color: var(--accent); font-family: monospace; font-size: 0.65rem; letter-spacing: 0.1em; text-transform: uppercase; }
+.process-card h3, .universe-panel h3 { margin: 14px 0 10px; font-family: var(--serif); font-size: 1.7rem; font-weight: 400; line-height: 1.15; overflow-wrap: anywhere; }
+.process-card p, .universe-panel p { margin: 0 0 16px; color: #afb0a4; font-size: 0.86rem; line-height: 1.7; }
+.process-card small { color: #8b8e80; font-family: monospace; font-size: 0.65rem; }
+.process-nav { position: absolute; bottom: 28px; left: 0; right: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.process-nav button { cursor: pointer; border: 0; border-top: 2px solid var(--line); background: none; color: #8b8e80; padding: 11px 0 0; text-align: left; font-family: monospace; font-size: 0.66rem; letter-spacing: 0.06em; text-transform: uppercase; }
+.process-nav button[aria-current] { border-color: var(--accent); color: var(--accent); }
+
+/* ---------- Project universe ---------- */
+.universe-section { border-bottom: 1px solid var(--line); }
+.universe-filters { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
+.universe-filters button { display: inline-flex; align-items: center; gap: 7px; cursor: pointer; border: 1px solid var(--line); background: none; color: var(--muted); padding: 7px 11px; font-family: monospace; font-size: 0.66rem; }
+.universe-filters button[aria-pressed="true"] { border-color: var(--accent); color: var(--foreground); }
+.universe-filters span { width: 7px; height: 7px; border-radius: 50%; }
+.universe-filters em { color: #777a6e; font-style: normal; }
+.universe { display: grid; grid-template-columns: 1fr 300px; border: 1px solid var(--line); background: radial-gradient(circle at 38% 50%, rgba(184, 247, 122, 0.07), transparent 60%); }
+.universe-stage { position: relative; min-width: 0; height: 580px; }
+.universe-canvas { position: absolute; inset: 0; }
+.universe-canvas canvas { display: block; width: 100%; height: 100%; }
+.universe-tip { position: absolute; pointer-events: none; transform: translate(-50%, -190%); border: 1px solid var(--accent); background: var(--background); padding: 5px 9px; font-family: monospace; font-size: 0.66rem; white-space: nowrap; opacity: 0; }
+.universe-panel { align-self: stretch; border-left: 1px solid var(--line); padding: 28px 24px; background: rgba(23, 26, 21, 0.6); }
+.universe-panel a { display: block; width: fit-content; margin-top: 10px; color: var(--accent); font-size: 0.76rem; }
+.universe-list { margin-top: 14px; }
+.universe-list summary { cursor: pointer; color: var(--muted); font-size: 0.8rem; }
+.universe-list ul { columns: 3 240px; margin: 18px 0 0; padding: 0; list-style: none; }
+.universe-list li { display: flex; justify-content: space-between; gap: 10px; break-inside: avoid; border-bottom: 1px solid var(--line); padding: 8px 0; font-size: 0.76rem; }
+.universe-list a { overflow-wrap: anywhere; }
+.universe-list span { color: #777a6e; font-family: monospace; font-size: 0.6rem; }
+
+/* ---------- 3D card tilt ---------- */
+.featured-card, .project-card, .recognition-card, .education-item, .profile-photo-frame { transform-style: preserve-3d; transition: transform 180ms ease-out, border-color 220ms ease, background-color 220ms ease; }
+.project-card { animation-fill-mode: backwards; }
+@media (hover: hover) {
+  .featured-card:hover, .project-card:hover, .recognition-card:hover {
+    background-image: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), rgba(184, 247, 122, 0.11), transparent 55%);
+    box-shadow: 0 22px 40px rgba(0, 0, 0, 0.35);
+  }
+}
+
+@media (max-width: 900px) {
+  .universe { grid-template-columns: 1fr; }
+  .universe-stage { height: 420px; }
+  .universe-panel { border-top: 1px solid var(--line); border-left: 0; }
+  .process-cards { top: auto; bottom: 80px; width: 100%; }
+  .process-card { top: auto; bottom: 0; padding: 19px; }
+}
+@media (max-width: 640px) {
+  .site-header nav a[href="#about"], .site-header nav a[href="#featured"] { display: none; }
+  .process-head { top: 30px; }
+  .process-card h3 { font-size: 1.4rem; }
+  .process-nav button { font-size: 0.52rem; }
+}

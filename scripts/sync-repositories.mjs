@@ -161,7 +161,9 @@ const repositories = await fetchRepositories();
 const eligibleRepositories = repositories
   .filter((repo) => repo.owner?.login?.toLowerCase() === username.toLowerCase())
   .filter((repo) => !excluded.has(repo.name))
-  .filter((repo) => repo.size > 0);
+  .filter((repo) => repo.size > 0)
+  // repositories.json is committed and published, so private repos stay out.
+  .filter((repo) => !repo.private);
 
 const projects = [];
 for (let index = 0; index < eligibleRepositories.length; index += 5) {
