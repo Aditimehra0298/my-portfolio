@@ -4,6 +4,8 @@ import HeroScene from "./HeroScene";
 import HowIWork from "./HowIWork";
 import ProjectGallery from "./ProjectGallery";
 import ProjectUniverse from "./ProjectUniverse";
+import SiteBackground from "./SiteBackground";
+import SkillSphere from "./SkillSphere";
 import TiltEffect from "./TiltEffect";
 
 const selectedRepositoryNames = [
@@ -143,6 +145,7 @@ const universeProjects = repositoryData.projects
 export default function Home() {
   return (
     <main>
+      <SiteBackground />
       <TiltEffect />
       <header className="site-header">
         <a className="wordmark" href="#" aria-label="Aditi Mehra, home">
@@ -305,6 +308,8 @@ export default function Home() {
           <p className="eyebrow">Tools of the trade</p>
           <h2 id="skills-title">Technical skills<span className="heading-period">.</span></h2>
         </div>
+        <div>
+        <SkillSphere skills={skillGroups.flatMap((group) => group.skills)} />
         <div className="skills-grid">
           {skillGroups.map((group) => (
             <article className="skill-group" key={group.name}>
@@ -314,6 +319,7 @@ export default function Home() {
               </div>
             </article>
           ))}
+        </div>
         </div>
       </section>
 
