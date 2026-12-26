@@ -1,6 +1,6 @@
 {
   "username": "Aditimehra0298",
-  "syncedAt": "2026-12-26T10:33:02.260Z",
+  "syncedAt": "2026-12-26T10:35:22.556Z",
   "projects": [
     {
       "name": "royaltech-lms",
@@ -43,34 +43,6 @@
       "archived": false,
       "fork": false,
       "updatedAt": "2026-12-24T06:37:27Z"
-    },
-    {
-      "name": "workpulse",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/workpulse",
-      "homepage": null,
-      "language": "Python",
-      "topics": [],
-      "stars": 1,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2026-12-24T06:37:26Z"
-    },
-    {
-      "name": "cppl",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/cppl",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2026-11-04T07:50:04Z"
     },
     {
       "name": "eurocert-webite",
@@ -157,20 +129,6 @@
       "updatedAt": "2026-09-12T04:13:51Z"
     },
     {
-      "name": "official-eurocert-site",
-      "description": "Official Eurocert site",
-      "url": "https://github.com/Aditimehra0298/official-eurocert-site",
-      "homepage": null,
-      "language": "HTML",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2026-09-08T06:43:51Z"
-    },
-    {
       "name": "doctor",
       "description": null,
       "url": "https://github.com/Aditimehra0298/doctor",
@@ -197,20 +155,6 @@
       "archived": false,
       "fork": false,
       "updatedAt": "2026-05-26T09:24:33Z"
-    },
-    {
-      "name": "EUROCERT-ASIA",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/EUROCERT-ASIA",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2026-05-15T05:09:53Z"
     },
     {
       "name": "cpp",
@@ -647,20 +591,6 @@
       "updatedAt": "2025-08-25T06:40:14Z"
     },
     {
-      "name": "ESG",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/ESG",
-      "homepage": null,
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-08-19T05:37:19Z"
-    },
-    {
       "name": "EU-CYBERSECURITY",
       "description": null,
       "url": "https://github.com/Aditimehra0298/EU-CYBERSECURITY",
@@ -717,76 +647,6 @@
       "updatedAt": "2025-08-12T10:12:40Z"
     },
     {
-      "name": "Meddevices",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/Meddevices",
-      "homepage": null,
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-08-07T11:18:10Z"
-    },
-    {
-      "name": "eurocertasia",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/eurocertasia",
-      "homepage": null,
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-07-24T07:27:56Z"
-    },
-    {
-      "name": "sftraining6",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/sftraining6",
-      "homepage": null,
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-07-21T10:36:23Z"
-    },
-    {
-      "name": "AI-traniee",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/AI-traniee",
-      "homepage": null,
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-07-14T10:47:06Z"
-    },
-    {
-      "name": "eamail-",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/eamail-",
-      "homepage": null,
-      "language": "HTML",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-07-04T10:42:30Z"
-    },
-    {
       "name": "ghg-brochure",
       "description": null,
       "url": "https://github.com/Aditimehra0298/ghg-brochure",
@@ -801,76 +661,6 @@
       "updatedAt": "2025-07-01T15:06:35Z"
     },
     {
-      "name": "futures",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/futures",
-      "homepage": null,
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-06-26T08:46:58Z"
-    },
-    {
-      "name": "sft",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/sft",
-      "homepage": null,
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-06-23T18:32:05Z"
-    },
-    {
-      "name": "image",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/image",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-06-23T17:36:40Z"
-    },
-    {
-      "name": "sftraining",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/sftraining",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-06-19T10:35:30Z"
-    },
-    {
-      "name": "project17",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/project17",
-      "homepage": null,
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-06-17T06:09:26Z"
-    },
-    {
       "name": "chatbot-evoke-ai",
       "description": null,
       "url": "https://github.com/Aditimehra0298/chatbot-evoke-ai",
@@ -883,90 +673,6 @@
       "archived": false,
       "fork": false,
       "updatedAt": "2025-06-16T08:08:30Z"
-    },
-    {
-      "name": "evoke-Ai",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/evoke-Ai",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-06-16T07:32:03Z"
-    },
-    {
-      "name": "netilfy",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/netilfy",
-      "homepage": null,
-      "language": "HTML",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-06-16T05:07:54Z"
-    },
-    {
-      "name": "evoke-ui",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/evoke-ui",
-      "homepage": null,
-      "language": "HTML",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-06-13T12:48:43Z"
-    },
-    {
-      "name": "my-projectai",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/my-projectai",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-06-13T11:37:43Z"
-    },
-    {
-      "name": "my-course",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/my-course",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-06-13T11:29:28Z"
-    },
-    {
-      "name": "chatbot-ui",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/chatbot-ui",
-      "homepage": "https://chatbot-ui-lyart-phi.vercel.app",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-06-13T07:30:32Z"
     },
     {
       "name": "uichatbot",
@@ -1009,20 +715,6 @@
       "archived": false,
       "fork": false,
       "updatedAt": "2025-06-05T17:54:23Z"
-    },
-    {
-      "name": "ai-based-hardware-Drone-IOT",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/ai-based-hardware-Drone-IOT",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": true,
-      "updatedAt": "2025-05-28T10:16:41Z"
     },
     {
       "name": "ai-resume-",
@@ -1221,20 +913,6 @@
       "updatedAt": "2024-04-14T20:39:15Z"
     },
     {
-      "name": "myproject",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/myproject",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2024-04-12T19:08:41Z"
-    },
-    {
       "name": "java-learn",
       "description": null,
       "url": "https://github.com/Aditimehra0298/java-learn",
@@ -1249,34 +927,6 @@
       "updatedAt": "2024-02-19T08:43:46Z"
     },
     {
-      "name": "aditimehra",
-      "description": "learning",
-      "url": "https://github.com/Aditimehra0298/aditimehra",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2024-01-15T08:29:37Z"
-    },
-    {
-      "name": "desktop-tutorial",
-      "description": "GitHub Desktop tutorial repository",
-      "url": "https://github.com/Aditimehra0298/desktop-tutorial",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2024-01-15T08:11:56Z"
-    },
-    {
       "name": "testrepo",
       "description": null,
       "url": "https://github.com/Aditimehra0298/testrepo",
@@ -1289,20 +939,6 @@
       "archived": false,
       "fork": false,
       "updatedAt": "2023-06-21T20:56:45Z"
-    },
-    {
-      "name": "git-test",
-      "description": "respo",
-      "url": "https://github.com/Aditimehra0298/git-test",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "private",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2022-07-13T09:32:22Z"
     },
     {
       "name": "bootstrap",
