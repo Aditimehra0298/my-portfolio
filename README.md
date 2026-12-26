@@ -1,11 +1,12 @@
 # Developer Portfolio
 
-A Next.js portfolio that automatically showcases GitHub repositories.
+A Next.js portfolio featuring selected, documented GitHub projects.
 
 ## Features
 
 - Fetches owned public and, with a token, private repositories
 - Uses README summaries when GitHub descriptions are missing and skips empty repositories
+- Highlights a curated selection of public projects instead of listing every repository
 - Displays repository descriptions, languages, topics, and demo links
 - Includes search and responsive project cards
 - Syncs daily and on pushes through GitHub Actions

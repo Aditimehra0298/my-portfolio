@@ -3,6 +3,15 @@ import Image from "next/image";
 import HeroScene from "./HeroScene";
 import ProjectGallery from "./ProjectGallery";
 
+const selectedRepositoryNames = [
+  "customer-churn-prediction",
+  "compliance-eye",
+  "sales-development-representative-SDR-",
+  "nova",
+  "certificate-generation",
+  "royaltech-lms",
+];
+
 const featuredProjects = [
   {
     number: "01",
@@ -106,6 +115,13 @@ const skillGroups = [
     skills: ["Power BI", "Tableau", "Excel", "Matplotlib", "Seaborn", "Streamlit"],
   },
 ];
+
+const selectedRepositories = selectedRepositoryNames.flatMap((name) => {
+  const project = repositoryData.projects.find(
+    (repository) => repository.name === name && repository.visibility === "public",
+  );
+  return project ? [project] : [];
+});
 
 export default function Home() {
   return (
@@ -318,17 +334,17 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="projects repository-section" id="work" aria-label="GitHub repositories">
+      <section className="projects repository-section" id="work" aria-label="Selected GitHub repositories">
         <div className="section-heading">
           <div>
-            <p className="eyebrow">More experiments & shipped work</p>
-            <h2>GitHub repositories<span className="heading-period">.</span></h2>
+            <p className="eyebrow">A focused selection</p>
+            <h2>Selected repositories<span className="heading-period">.</span></h2>
           </div>
           <p className="section-note">
-            Search the full, automatically synced collection of non-empty repositories.
+            Six public projects, selected for their documentation and fit with my work in AI and software.
           </p>
         </div>
-        <ProjectGallery projects={repositoryData.projects} />
+        <ProjectGallery projects={selectedRepositories} />
       </section>
 
       <footer className="site-footer">
