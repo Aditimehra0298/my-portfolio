@@ -43,17 +43,21 @@ export default function ProjectGallery({ projects }: { projects: Project[] }) {
             placeholder="Name, language, or technology"
           />
         </label>
-        <p>{filteredProjects.length} projects</p>
+        <p>
+          <span className="project-count">{String(filteredProjects.length).padStart(2, "0")}</span>
+          <span>{filteredProjects.length === 1 ? " project" : " projects"}</span>
+        </p>
       </div>
 
       <div className="project-grid">
-        {filteredProjects.map((project) => (
-          <article className="project-card" key={project.name}>
+        {filteredProjects.map((project, index) => (
+          <article
+            className="project-card"
+            key={project.name}
+            style={{ animationDelay: `${Math.min(index, 10) * 65}ms` }}
+          >
             <div className="card-topline">
-              <span className="status">
-                {project.visibility}
-                {project.archived ? " / archived" : ""}
-              </span>
+              <span className="status"><span />{project.visibility}{project.archived ? " / archived" : ""}</span>
               {project.language && <span className="language">{project.language}</span>}
             </div>
             <h2>{project.name}</h2>
@@ -69,11 +73,11 @@ export default function ProjectGallery({ projects }: { projects: Project[] }) {
             )}
             <div className="card-actions">
               <a href={project.url} target="_blank" rel="noreferrer">
-                Repository
+                View repository <span aria-hidden="true">↗</span>
               </a>
               {project.homepage && (
                 <a href={project.homepage} target="_blank" rel="noreferrer">
-                  Live demo
+                  Live demo <span aria-hidden="true">↗</span>
                 </a>
               )}
             </div>
