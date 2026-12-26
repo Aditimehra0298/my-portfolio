@@ -51,11 +51,16 @@ export default function ProjectUniverse({ projects }: { projects: UniverseProjec
     let moved = 0;
     let lastX = 0;
     let lastY = 0;
+    let spin = 0;
 
     const stage = createStage(mount, (_, delta) => {
       const { camera, renderer, reduced } = stage!;
       camera.position.z = camera.aspect < 1 ? 13.5 : 10;
-      if (!dragging && !hovered && !reduced) globe.rotation.y += delta * 0.09;
+      if (!dragging && !reduced) {
+        // Momentum from a flick fades out, then the slow drift takes over.
+        globe.rotation.y += spin + (hovered ? 0 : delta * 0.09);
+        spin *= Math.exp(-delta * 2.2);
+      }
       globe.updateMatrixWorld();
       raycaster.setFromCamera(pointer, camera);
       const hit = raycaster.intersectObjects(nodes)[0];
@@ -66,8 +71,9 @@ export default function ProjectUniverse({ projects }: { projects: UniverseProjec
         const project = projects[i];
         const match = filterRef.current === "All" || project.language === filterRef.current;
         const focus = node === hovered || selectedRef.current?.name === project.name;
-        node.scale.setScalar(focus ? 1.9 : match ? 1 : 0.55);
-        (node.material as THREE.MeshBasicMaterial).opacity = match || focus ? 1 : 0.12;
+        const size = focus ? 1.9 : match ? 1 : 0.55;
+        node.scale.setScalar(THREE.MathUtils.damp(node.scale.x, size, 10, delta));
+        (node.material as THREE.MeshStandardMaterial).opacity = match || focus ? 1 : 0.12;
       });
 
       if (hovered) {
@@ -91,7 +97,14 @@ export default function ProjectUniverse({ projects }: { projects: UniverseProjec
       const angle = i * Math.PI * (3 - Math.sqrt(5));
       const node = new THREE.Mesh(
         geometry,
-        new THREE.MeshBasicMaterial({ color: colorOf(project.language), transparent: true }),
+        new THREE.MeshStandardMaterial({
+          color: colorOf(project.language),
+          emissive: colorOf(project.language),
+          emissiveIntensity: 0.35,
+          metalness: 0.4,
+          roughness: 0.2,
+          transparent: true,
+        }),
       );
       node.position.set(Math.cos(angle) * radius, y, Math.sin(angle) * radius).multiplyScalar(3.4);
       node.userData.name = project.name;
@@ -130,6 +143,7 @@ export default function ProjectUniverse({ projects }: { projects: UniverseProjec
       const dy = event.clientY - lastY;
       moved += Math.abs(dx) + Math.abs(dy);
       globe.rotation.y += dx * 0.006;
+      spin = stage!.reduced ? 0 : dx * 0.006;
       globe.rotation.x = THREE.MathUtils.clamp(globe.rotation.x + dy * 0.006, -1, 1);
       lastX = event.clientX;
       lastY = event.clientY;

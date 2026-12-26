@@ -66,31 +66,51 @@ export default function HowIWork() {
 
     const animated: ((time: number) => void)[] = [];
     let current = progressRef.current * (stages.length - 1);
+    let velocity = 0;
+    const pointer = new THREE.Vector2();
+    const look = new THREE.Vector2();
+    const movePointer = (event: PointerEvent) => {
+      pointer.set(event.clientX / window.innerWidth - 0.5, event.clientY / window.innerHeight - 0.5);
+    };
     const stage = createStage(mount, (time, delta) => {
       const target = progressRef.current * (stages.length - 1);
-      current += (target - current) * Math.min(delta * 5, 1);
+      // A damped spring gives the camera weight as it starts and stops.
+      velocity += ((target - current) * 38 - velocity * 11) * delta;
+      current += velocity * delta;
+      if (!stage!.reduced) look.lerp(pointer, 0.05);
       const { camera } = stage!;
       const x = current * GAP;
       // On wide screens the text card sits on the left, so shift the scene right.
       const wide = camera.aspect > 1.1;
       const shift = wide ? -2.4 : 0;
       const distance = wide ? 9.5 : camera.aspect < 0.7 ? 14 : 12;
-      camera.position.set(x + shift, 1.8, distance);
+      camera.position.set(x + shift + look.x * 1.6, 1.8 - look.y * 1.1, distance);
       camera.lookAt(x + shift, wide ? 0 : -1.4, 0);
       animated.forEach((update) => update(time));
     });
     if (!stage) return;
-    const { scene } = stage;
+    const { scene, renderer } = stage;
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFShadowMap;
+    window.addEventListener("pointermove", movePointer);
 
-    scene.add(new THREE.AmbientLight(0xcfeede, 1.4));
-    const sun = new THREE.DirectionalLight(0xe6ffd0, 2.2);
-    sun.position.set(4, 8, 6);
-    scene.add(sun);
+    scene.add(new THREE.AmbientLight(0xcfeede, 0.5));
+    // The light travels with the camera so every station casts a shadow.
+    const sun = new THREE.DirectionalLight(0xe6ffd0, 2.4);
+    sun.castShadow = true;
+    sun.shadow.mapSize.set(1024, 1024);
+    sun.shadow.radius = 5;
+    Object.assign(sun.shadow.camera, { left: -6, right: 6, top: 6, bottom: -6, far: 30 });
+    scene.add(sun, sun.target);
+    animated.push(() => {
+      sun.position.set(current * GAP + 3, 9, 5);
+      sun.target.position.set(current * GAP, -1, 0);
+    });
 
     const solid = (color: number) =>
-      new THREE.MeshStandardMaterial({ color, metalness: 0.45, roughness: 0.3 });
+      new THREE.MeshPhysicalMaterial({ color, metalness: 0.75, roughness: 0.22, clearcoat: 0.8 });
     const glow = (color: number) =>
-      new THREE.MeshStandardMaterial({ color, emissive: color, emissiveIntensity: 0.6 });
+      new THREE.MeshStandardMaterial({ color, emissive: color, emissiveIntensity: 0.4 });
     const line = (points: THREE.Vector3[], opacity = 0.35) =>
       new THREE.Line(
         new THREE.BufferGeometry().setFromPoints(points),
@@ -107,12 +127,19 @@ export default function HowIWork() {
       group.position.x = index * GAP;
       const base = new THREE.Mesh(
         new THREE.CylinderGeometry(2.5, 2.7, 0.18, 6),
-        solid(0x222a1d),
+        // Matte floor, so shadows read clearly on it.
+        new THREE.MeshStandardMaterial({ color: 0x222a1d, metalness: 0.1, roughness: 0.85 }),
       );
       base.position.y = -2;
       group.add(base, outline(base.geometry).translateY(-2));
       scene.add(group);
       return group;
+    });
+
+    // Everything added from here on belongs to a station and can assemble.
+    const baseParts = stations.map((station) => station.children.length);
+    stations.forEach((station) => {
+      station.children[0].receiveShadow = true;
     });
 
     // 1. Understand: requirement notes gathering around a question.
@@ -216,6 +243,29 @@ export default function HowIWork() {
       loop.rotation.set(time * 0.25, time * 0.4, 0);
     });
 
+    // Gather each station's pieces so they can rise in as the camera arrives.
+    const assemblies = stations.map((station, i) => {
+      const assembly = new THREE.Group();
+      assembly.add(...station.children.slice(baseParts[i]));
+      assembly.traverse((object) => {
+        const mesh = object as THREE.Mesh;
+        if (mesh.isMesh) mesh.castShadow = true;
+      });
+      station.add(assembly);
+      return assembly;
+    });
+    animated.push((time) => {
+      assemblies.forEach((assembly, i) => {
+        const near = THREE.MathUtils.clamp(1.25 - Math.abs(current - i) * 1.4, 0, 1);
+        // Ease out with a slight overshoot, like something settling.
+        const t = near - 1;
+        const settle = 1 + 2.7 * t * t * t + 1.7 * t * t;
+        assembly.scale.setScalar(Math.max(settle, 0.001));
+        assembly.position.y = (1 - near) * -1.6 + Math.sin(time * 1.1 + i) * 0.08;
+        assembly.rotation.y = (1 - near) * 1.8;
+      });
+    });
+
     // The path that links the stages, with a marker travelling along it.
     scene.add(line(
       [new THREE.Vector3(-4, -1.85, 0), new THREE.Vector3((stages.length - 1) * GAP + 4, -1.85, 0)],
@@ -228,7 +278,10 @@ export default function HowIWork() {
     });
 
     stage.start();
-    return () => stage.dispose();
+    return () => {
+      window.removeEventListener("pointermove", movePointer);
+      stage.dispose();
+    };
   }, []);
 
   const goTo = (index: number) => {

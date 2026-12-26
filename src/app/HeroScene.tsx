@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import * as THREE from "three";
+import { addStudioReflections } from "./three/stage";
 
 export default function HeroScene() {
   const mountRef = useRef<HTMLDivElement>(null);
@@ -24,6 +25,7 @@ export default function HeroScene() {
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.toneMappingExposure = 1.2;
     mount.appendChild(renderer.domElement);
+    const releaseReflections = addStudioReflections(renderer, scene);
 
     const stage = new THREE.Group();
     const sculpture = new THREE.Group();
@@ -38,11 +40,12 @@ export default function HeroScene() {
     scene.add(rimLight);
 
     const core = new THREE.Mesh(
-      new THREE.IcosahedronGeometry(1.15, 2),
+      new THREE.SphereGeometry(1.15, 96, 96),
       new THREE.MeshPhysicalMaterial({
         color: 0xa9f779,
-        metalness: 0.62,
-        roughness: 0.2,
+        metalness: 0.85,
+        roughness: 0.14,
+        iridescence: 0.6,
         clearcoat: 0.9,
         clearcoatRoughness: 0.16,
         emissive: 0x17381e,
@@ -50,6 +53,23 @@ export default function HeroScene() {
       }),
     );
     sculpture.add(core);
+    const restPositions = Float32Array.from(core.geometry.attributes.position.array);
+    // Overlapping waves make the surface ripple like liquid.
+    const ripple = (time: number) => {
+      const position = core.geometry.attributes.position;
+      for (let i = 0; i < position.count; i += 1) {
+        const x = restPositions[i * 3];
+        const y = restPositions[i * 3 + 1];
+        const z = restPositions[i * 3 + 2];
+        const swell = 1
+          + Math.sin(x * 3 + time * 1.3) * 0.028
+          + Math.sin(y * 4 - time * 1.7) * 0.022
+          + Math.sin(z * 5 + time * 1.1) * 0.018;
+        position.setXYZ(i, x * swell, y * swell, z * swell);
+      }
+      position.needsUpdate = true;
+      core.geometry.computeVertexNormals();
+    };
 
     const wireframe = new THREE.Mesh(
       new THREE.IcosahedronGeometry(1.2, 2),
@@ -147,6 +167,18 @@ export default function HeroScene() {
       sculpture.rotation.x += (-pointer.y * 0.12 - sculpture.rotation.x) * 0.018;
       sculpture.rotation.z = Math.sin(time * 0.24) * 0.08;
       sculpture.position.y = Math.sin(time * 0.6) * 0.12;
+      ripple(time);
+      wireframe.rotation.y = time * 0.08;
+      satellites.forEach((satellite, i) => {
+        const angle = time * (0.55 - i * 0.12) + i * 2.1;
+        const radius = 1.85 + i * 0.22;
+        satellite.position.set(
+          Math.cos(angle) * radius,
+          Math.sin(angle) * radius * (i === 1 ? -0.45 : 0.45),
+          Math.sin(angle) * radius * 0.6,
+        );
+        satellite.rotation.set(time, time * 1.3, 0);
+      });
       rings[0].rotation.z += 0.0015;
       rings[1].rotation.y -= 0.001;
       particles.rotation.y = time * 0.012;
@@ -178,6 +210,7 @@ export default function HeroScene() {
           materials.forEach((material) => material.dispose());
         }
       });
+      releaseReflections();
       renderer.dispose();
       renderer.domElement.remove();
     };

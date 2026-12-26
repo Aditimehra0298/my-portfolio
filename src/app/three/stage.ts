@@ -1,4 +1,18 @@
 import * as THREE from "three";
+import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+
+/** Soft studio lighting that gives metal and glass something real to reflect. */
+export function addStudioReflections(renderer: THREE.WebGLRenderer, scene: THREE.Scene) {
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  const generator = new THREE.PMREMGenerator(renderer);
+  const room = new RoomEnvironment();
+  const target = generator.fromScene(room, 0.04);
+  scene.environment = target.texture;
+  scene.environmentIntensity = 0.45;
+  room.dispose();
+  generator.dispose();
+  return () => target.dispose();
+}
 
 /** Shared renderer setup: resizing, pausing when off screen, and cleanup. */
 export function createStage(
@@ -16,6 +30,7 @@ export function createStage(
 
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(42, 1, 0.1, 200);
+  const releaseReflections = addStudioReflections(renderer, scene);
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const clock = new THREE.Clock();
   let visible = true;
@@ -61,6 +76,7 @@ export function createStage(
           [item.material].flat().forEach((material) => material.dispose());
         }
       });
+      releaseReflections();
       renderer.dispose();
       renderer.domElement.remove();
     },

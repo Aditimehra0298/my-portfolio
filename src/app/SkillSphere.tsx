@@ -13,6 +13,7 @@ export default function SkillSphere({ skills }: { skills: string[] }) {
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     let angle = 0;
     let speed = 0.0035;
+    let targetSpeed = speed;
     let frame = 0;
     let visible = true;
 
@@ -33,15 +34,16 @@ export default function SkillSphere({ skills }: { skills: string[] }) {
     const loop = () => {
       frame = requestAnimationFrame(loop);
       if (!visible || reduced) return;
+      speed += (targetSpeed - speed) * 0.04;
       angle += speed;
       draw();
     };
     const steer = (event: PointerEvent) => {
       const rect = sphere.getBoundingClientRect();
-      speed = ((event.clientX - rect.left) / rect.width - 0.5) * 0.02;
+      targetSpeed = ((event.clientX - rect.left) / rect.width - 0.5) * 0.02;
     };
     const release = () => {
-      speed = 0.0035;
+      targetSpeed = 0.0035;
     };
     const observer = new IntersectionObserver(([entry]) => {
       visible = entry.isIntersecting;
