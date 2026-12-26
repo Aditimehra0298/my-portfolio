@@ -1,10 +1,10 @@
 {
   "username": "Aditimehra0298",
-  "syncedAt": "2026-12-26T10:35:22.556Z",
+  "syncedAt": "2026-12-26T12:22:28.664Z",
   "projects": [
     {
       "name": "royaltech-lms",
-      "description": null,
+      "description": "Coursera-style course marketplace LMS — browse, enroll, learn, and certify in AI, cloud, data, software, cybersecurity, and business innovation.",
       "url": "https://github.com/Aditimehra0298/royaltech-lms",
       "homepage": null,
       "language": "TypeScript",
@@ -32,7 +32,7 @@
     },
     {
       "name": "sales-development-representative-SDR-",
-      "description": null,
+      "description": "AI-powered Sales Development Representative platform prototype. Demonstrates prospect discovery, company research, personalized outreach, reply classification, lead qualification, and meeting scheduling — end to end — without requiring live Gmail, Calendar, or Apollo credentials.",
       "url": "https://github.com/Aditimehra0298/sales-development-representative-SDR-",
       "homepage": null,
       "language": "TypeScript",
@@ -45,8 +45,22 @@
       "updatedAt": "2026-12-24T06:37:27Z"
     },
     {
+      "name": "workpulse",
+      "description": "Transparent, consent-based employee activity monitoring for Windows and macOS (internal use, 25-50 employees, night-shift aware). No screenshots, no keylogging, no collection outside authorized work sessions.",
+      "url": "https://github.com/Aditimehra0298/workpulse",
+      "homepage": null,
+      "language": "Python",
+      "topics": [],
+      "stars": 1,
+      "forks": 0,
+      "visibility": "private",
+      "archived": false,
+      "fork": false,
+      "updatedAt": "2026-12-24T06:37:26Z"
+    },
+    {
       "name": "eurocert-webite",
-      "description": null,
+      "description": "If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the TS template for information on how to integrate TypeScript and typescript-eslint in your project.",
       "url": "https://github.com/Aditimehra0298/eurocert-webite",
       "homepage": null,
       "language": "JavaScript",
@@ -60,7 +74,7 @@
     },
     {
       "name": "lms-app",
-      "description": null,
+      "description": "This LMS uses MySQL. phpMyAdmin is not required. You may install it for safety / backups only.",
       "url": "https://github.com/Aditimehra0298/lms-app",
       "homepage": null,
       "language": "TypeScript",
@@ -88,7 +102,7 @@
     },
     {
       "name": "ITC-WEBSITE",
-      "description": null,
+      "description": "Static HTML reference files live under legacy-pages/ and index.html (not used by Next.js).",
       "url": "https://github.com/Aditimehra0298/ITC-WEBSITE",
       "homepage": null,
       "language": "HTML",
@@ -102,7 +116,7 @@
     },
     {
       "name": "certificate-generation",
-      "description": null,
+      "description": "Production-ready Flask API that generates multi-page landscape A4 certificate PDFs from PNG templates. Designed for n8n HTTP workflows and deployment on Render or Railway (free tiers).",
       "url": "https://github.com/Aditimehra0298/certificate-generation",
       "homepage": "https://certificate-generation-navy.vercel.app",
       "language": "Python",
@@ -116,7 +130,7 @@
     },
     {
       "name": "app",
-      "description": null,
+      "description": "Professional assessment & certification app for training firms — built with industry-standard technology.",
       "url": "https://github.com/Aditimehra0298/app",
       "homepage": null,
       "language": "Python",
@@ -129,8 +143,22 @@
       "updatedAt": "2026-09-12T04:13:51Z"
     },
     {
+      "name": "official-eurocert-site",
+      "description": "Official Eurocert site",
+      "url": "https://github.com/Aditimehra0298/official-eurocert-site",
+      "homepage": null,
+      "language": "HTML",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "visibility": "private",
+      "archived": false,
+      "fork": false,
+      "updatedAt": "2026-09-08T06:43:51Z"
+    },
+    {
       "name": "doctor",
-      "description": null,
+      "description": "If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the TS template for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.",
       "url": "https://github.com/Aditimehra0298/doctor",
       "homepage": "https://doctor-ten-tan.vercel.app",
       "language": "JavaScript",
@@ -144,7 +172,7 @@
     },
     {
       "name": "iso14001-2026",
-      "description": null,
+      "description": "ISO 14001 Transition Landing Page (Next.js)",
       "url": "https://github.com/Aditimehra0298/iso14001-2026",
       "homepage": "https://iso14001-2026.vercel.app",
       "language": "TypeScript",
@@ -155,20 +183,6 @@
       "archived": false,
       "fork": false,
       "updatedAt": "2026-05-26T09:24:33Z"
-    },
-    {
-      "name": "cpp",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/cpp",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "public",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2026-05-04T11:41:38Z"
     },
     {
       "name": "n2",
@@ -186,7 +200,7 @@
     },
     {
       "name": "lms",
-      "description": null,
+      "description": "A modern, responsive landing page for SF Trainings LMS with a beautiful WebGL Aurora background effect.",
       "url": "https://github.com/Aditimehra0298/lms",
       "homepage": null,
       "language": "JavaScript",
@@ -199,22 +213,8 @@
       "updatedAt": "2026-04-06T09:46:20Z"
     },
     {
-      "name": "eurocertasia-erbiste",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/eurocertasia-erbiste",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "public",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2026-02-16T09:38:44Z"
-    },
-    {
       "name": "nova",
-      "description": null,
+      "description": "A Python tool to extract comprehensive influencer data from Hunter.io using their API. This tool can enrich email addresses, LinkedIn profiles, and search domains for influencer contacts.",
       "url": "https://github.com/Aditimehra0298/nova",
       "homepage": null,
       "language": "Python",
@@ -242,7 +242,7 @@
     },
     {
       "name": "mdes-3",
-      "description": null,
+      "description": "This is a static website for MDES (Machinery Design Excellence) featuring collaborator cards and interactive elements.",
       "url": "https://github.com/Aditimehra0298/mdes-3",
       "homepage": null,
       "language": "HTML",
@@ -270,7 +270,7 @@
     },
     {
       "name": "mdes-eurocert",
-      "description": null,
+      "description": "A beautiful, modern hero section built with React and Tailwind CSS for EUROCERT's ENGIMACH event.",
       "url": "https://github.com/Aditimehra0298/mdes-eurocert",
       "homepage": null,
       "language": "JavaScript",
@@ -284,7 +284,7 @@
     },
     {
       "name": "MDEC-SHOWCASE",
-      "description": null,
+      "description": "A modern, responsive e-commerce landing page built with React featuring an orange-black gradient theme.",
       "url": "https://github.com/Aditimehra0298/MDEC-SHOWCASE",
       "homepage": null,
       "language": "JavaScript",
@@ -312,7 +312,7 @@
     },
     {
       "name": "LLM-model",
-      "description": null,
+      "description": "This project provides a simple implementation of a Large Language Model (LLM) based on the Transformer architecture.",
       "url": "https://github.com/Aditimehra0298/LLM-model",
       "homepage": null,
       "language": "Python",
@@ -323,20 +323,6 @@
       "archived": false,
       "fork": false,
       "updatedAt": "2025-10-15T10:23:32Z"
-    },
-    {
-      "name": "lll",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/lll",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "public",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-10-15T10:12:11Z"
     },
     {
       "name": "itc-ce",
@@ -354,7 +340,7 @@
     },
     {
       "name": "eac",
-      "description": null,
+      "description": "A modern, responsive conference landing page built with React and Vite.",
       "url": "https://github.com/Aditimehra0298/eac",
       "homepage": null,
       "language": "JavaScript",
@@ -368,7 +354,7 @@
     },
     {
       "name": "awwa-super-admin",
-      "description": null,
+      "description": "A secure, modern web application for managing military families and personnel information, specifically designed for the 624 EME BN (Battalion). The system is called \"दीप\" (Deep) with the tagline \"जागरूकता से आत्मनिर्भरता\" (Awareness to Self-reliance).",
       "url": "https://github.com/Aditimehra0298/awwa-super-admin",
       "homepage": null,
       "language": "HTML",
@@ -382,7 +368,7 @@
     },
     {
       "name": "awwa-families",
-      "description": null,
+      "description": "A modern, responsive dashboard built with Next.js 14, React 18, TypeScript, and Tailwind CSS. Features a clean design with your Awwa brand colors and serif typography.",
       "url": "https://github.com/Aditimehra0298/awwa-families",
       "homepage": null,
       "language": "HTML",
@@ -396,7 +382,7 @@
     },
     {
       "name": "Awwa",
-      "description": null,
+      "description": "AWWA Family Management System",
       "url": "https://github.com/Aditimehra0298/Awwa",
       "homepage": null,
       "language": "HTML",
@@ -407,34 +393,6 @@
       "archived": false,
       "fork": false,
       "updatedAt": "2025-09-27T08:30:49Z"
-    },
-    {
-      "name": "awwa-project",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/awwa-project",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "public",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-09-27T04:55:44Z"
-    },
-    {
-      "name": "image34",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/image34",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "public",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-09-26T09:11:50Z"
     },
     {
       "name": "campaign",
@@ -466,7 +424,7 @@
     },
     {
       "name": "compliance-eye",
-      "description": null,
+      "description": "A modern, responsive React application for compliance management with real-time evidence capture and audit readiness features.",
       "url": "https://github.com/Aditimehra0298/compliance-eye",
       "homepage": null,
       "language": "CSS",
@@ -480,7 +438,7 @@
     },
     {
       "name": "Iot",
-      "description": null,
+      "description": "A modern, responsive landing page for an IoT and Electronics training academy built with React and Tailwind CSS.",
       "url": "https://github.com/Aditimehra0298/Iot",
       "homepage": null,
       "language": "JavaScript",
@@ -494,7 +452,7 @@
     },
     {
       "name": "demosmsyration",
-      "description": null,
+      "description": "This repository contains the IoT proposal project.",
       "url": "https://github.com/Aditimehra0298/demosmsyration",
       "homepage": null,
       "language": "HTML",
@@ -508,7 +466,7 @@
     },
     {
       "name": "iot-propoasal",
-      "description": null,
+      "description": "This repository contains the IoT proposal project.",
       "url": "https://github.com/Aditimehra0298/iot-propoasal",
       "homepage": null,
       "language": "HTML",
@@ -521,22 +479,8 @@
       "updatedAt": "2025-09-11T11:08:45Z"
     },
     {
-      "name": "Jallas-Pharmacy",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/Jallas-Pharmacy",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "public",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-09-01T07:24:57Z"
-    },
-    {
       "name": "damnartcoursecreator-ai",
-      "description": null,
+      "description": "This project has been optimized for smooth video playback on Netlify with the following improvements:",
       "url": "https://github.com/Aditimehra0298/damnartcoursecreator-ai",
       "homepage": null,
       "language": "TypeScript",
@@ -550,7 +494,7 @@
     },
     {
       "name": "coursecreator",
-      "description": null,
+      "description": "This project has been optimized for smooth video playback on Netlify with the following improvements:",
       "url": "https://github.com/Aditimehra0298/coursecreator",
       "homepage": "https://damnartcoursecreatorai.vercel.app",
       "language": "TypeScript",
@@ -561,20 +505,6 @@
       "archived": false,
       "fork": false,
       "updatedAt": "2025-08-26T11:01:35Z"
-    },
-    {
-      "name": "videos-1",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/videos-1",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "public",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-08-26T10:45:57Z"
     },
     {
       "name": "LLM",
@@ -589,6 +519,20 @@
       "archived": false,
       "fork": false,
       "updatedAt": "2025-08-25T06:40:14Z"
+    },
+    {
+      "name": "ESG",
+      "description": "A comprehensive ESG (Environmental, Social, and Governance) assessment platform with PostgreSQL database integration.",
+      "url": "https://github.com/Aditimehra0298/ESG",
+      "homepage": null,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "visibility": "private",
+      "archived": false,
+      "fork": false,
+      "updatedAt": "2025-08-19T05:37:19Z"
     },
     {
       "name": "EU-CYBERSECURITY",
@@ -634,7 +578,7 @@
     },
     {
       "name": "antibribery",
-      "description": null,
+      "description": "A comprehensive web application for conducting anti-bribery and corruption audits, built with React, TypeScript, and Tailwind CSS.",
       "url": "https://github.com/Aditimehra0298/antibribery",
       "homepage": null,
       "language": "TypeScript",
@@ -645,6 +589,76 @@
       "archived": false,
       "fork": false,
       "updatedAt": "2025-08-12T10:12:40Z"
+    },
+    {
+      "name": "Meddevices",
+      "description": null,
+      "url": "https://github.com/Aditimehra0298/Meddevices",
+      "homepage": null,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "visibility": "private",
+      "archived": false,
+      "fork": false,
+      "updatedAt": "2025-08-07T11:18:10Z"
+    },
+    {
+      "name": "eurocertasia",
+      "description": null,
+      "url": "https://github.com/Aditimehra0298/eurocertasia",
+      "homepage": null,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "visibility": "private",
+      "archived": false,
+      "fork": false,
+      "updatedAt": "2025-07-24T07:27:56Z"
+    },
+    {
+      "name": "sftraining6",
+      "description": null,
+      "url": "https://github.com/Aditimehra0298/sftraining6",
+      "homepage": null,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "visibility": "private",
+      "archived": false,
+      "fork": false,
+      "updatedAt": "2025-07-21T10:36:23Z"
+    },
+    {
+      "name": "AI-traniee",
+      "description": null,
+      "url": "https://github.com/Aditimehra0298/AI-traniee",
+      "homepage": null,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "visibility": "private",
+      "archived": false,
+      "fork": false,
+      "updatedAt": "2025-07-14T10:47:06Z"
+    },
+    {
+      "name": "eamail-",
+      "description": null,
+      "url": "https://github.com/Aditimehra0298/eamail-",
+      "homepage": null,
+      "language": "HTML",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "visibility": "private",
+      "archived": false,
+      "fork": false,
+      "updatedAt": "2025-07-04T10:42:30Z"
     },
     {
       "name": "ghg-brochure",
@@ -661,6 +675,62 @@
       "updatedAt": "2025-07-01T15:06:35Z"
     },
     {
+      "name": "futures",
+      "description": null,
+      "url": "https://github.com/Aditimehra0298/futures",
+      "homepage": null,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "visibility": "private",
+      "archived": false,
+      "fork": false,
+      "updatedAt": "2025-06-26T08:46:58Z"
+    },
+    {
+      "name": "sft",
+      "description": null,
+      "url": "https://github.com/Aditimehra0298/sft",
+      "homepage": null,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "visibility": "private",
+      "archived": false,
+      "fork": false,
+      "updatedAt": "2025-06-23T18:32:05Z"
+    },
+    {
+      "name": "image",
+      "description": null,
+      "url": "https://github.com/Aditimehra0298/image",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "visibility": "private",
+      "archived": false,
+      "fork": false,
+      "updatedAt": "2025-06-23T17:36:40Z"
+    },
+    {
+      "name": "project17",
+      "description": null,
+      "url": "https://github.com/Aditimehra0298/project17",
+      "homepage": null,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "visibility": "private",
+      "archived": false,
+      "fork": false,
+      "updatedAt": "2025-06-17T06:09:26Z"
+    },
+    {
       "name": "chatbot-evoke-ai",
       "description": null,
       "url": "https://github.com/Aditimehra0298/chatbot-evoke-ai",
@@ -675,18 +745,46 @@
       "updatedAt": "2025-06-16T08:08:30Z"
     },
     {
-      "name": "uichatbot",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/uichatbot",
+      "name": "netilfy",
+      "description": "A modern, responsive website for DamnArt AI's intelligent chatbot solutions with integrated Botpress chat widget.",
+      "url": "https://github.com/Aditimehra0298/netilfy",
       "homepage": null,
-      "language": null,
+      "language": "HTML",
       "topics": [],
       "stars": 0,
       "forks": 0,
-      "visibility": "public",
+      "visibility": "private",
       "archived": false,
       "fork": false,
-      "updatedAt": "2025-06-09T15:03:52Z"
+      "updatedAt": "2025-06-16T05:07:54Z"
+    },
+    {
+      "name": "evoke-ui",
+      "description": "A modern, responsive website for DamnArt AI's intelligent chatbot solutions with integrated Botpress chat widget.",
+      "url": "https://github.com/Aditimehra0298/evoke-ui",
+      "homepage": null,
+      "language": "HTML",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "visibility": "private",
+      "archived": false,
+      "fork": false,
+      "updatedAt": "2025-06-13T12:48:43Z"
+    },
+    {
+      "name": "chatbot-ui",
+      "description": "A modern, responsive website for DamnArt AI's intelligent chatbot solutions with integrated Botpress chat widget.",
+      "url": "https://github.com/Aditimehra0298/chatbot-ui",
+      "homepage": "https://chatbot-ui-lyart-phi.vercel.app",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "visibility": "private",
+      "archived": false,
+      "fork": false,
+      "updatedAt": "2025-06-13T07:30:32Z"
     },
     {
       "name": "aditimehra0298.github.io",
@@ -717,6 +815,20 @@
       "updatedAt": "2025-06-05T17:54:23Z"
     },
     {
+      "name": "ai-based-hardware-Drone-IOT",
+      "description": "1. Our concept revolves around the creation of autonomous delivery drones that are capable of performing deliveries without manual intervention.",
+      "url": "https://github.com/Aditimehra0298/ai-based-hardware-Drone-IOT",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "visibility": "private",
+      "archived": false,
+      "fork": true,
+      "updatedAt": "2025-05-28T10:16:41Z"
+    },
+    {
       "name": "ai-resume-",
       "description": "This project is an intelligent system that recommends the most suitable job opportunities to users by analyzing their resumes using AI and NLP techniques. It streamlines the job-hunting process by matching user skills and experience with job postings, thereby improving both candidate experience and recruitment efficiency.",
       "url": "https://github.com/Aditimehra0298/ai-resume-",
@@ -729,20 +841,6 @@
       "archived": false,
       "fork": false,
       "updatedAt": "2025-05-28T06:40:39Z"
-    },
-    {
-      "name": "ai-job-recommender-platform",
-      "description": "\"An AI-powered job recommendation system using NLP and resume parsing.\"",
-      "url": "https://github.com/Aditimehra0298/ai-job-recommender-platform",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "public",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-05-27T18:08:51Z"
     },
     {
       "name": "weddiingwizgard",
@@ -773,64 +871,8 @@
       "updatedAt": "2025-05-27T16:30:32Z"
     },
     {
-      "name": "sales-ops",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/sales-ops",
-      "homepage": "replit.com/@aditimehra0298/sales-ops-dashboard",
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "public",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-05-27T16:08:47Z"
-    },
-    {
-      "name": "sales-ops-dashboard_1",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/sales-ops-dashboard_1",
-      "homepage": "replit.com/@aditimehra0298/sales-ops-dashboard",
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "public",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-05-27T16:08:29Z"
-    },
-    {
-      "name": "sales-ops-dashboard",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/sales-ops-dashboard",
-      "homepage": "replit.com/@aditimehra0298/sales-ops-dashboard",
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "public",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-05-27T16:08:00Z"
-    },
-    {
-      "name": "sales-dashboard",
-      "description": "Real-time Sales & Operations Dashboard built with Dash",
-      "url": "https://github.com/Aditimehra0298/sales-dashboard",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "public",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-05-27T15:55:04Z"
-    },
-    {
       "name": "todo-list",
-      "description": null,
+      "description": "This is a Next.js project bootstrapped with create-next-app.",
       "url": "https://github.com/Aditimehra0298/todo-list",
       "homepage": null,
       "language": "JavaScript",
@@ -841,20 +883,6 @@
       "archived": false,
       "fork": false,
       "updatedAt": "2025-05-27T15:48:04Z"
-    },
-    {
-      "name": "ecommerce-sales-dashboard",
-      "description": "\"Interactive E-Commerce Sales Dashboard built with Dash and Python\".",
-      "url": "https://github.com/Aditimehra0298/ecommerce-sales-dashboard",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "public",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2025-05-19T18:21:20Z"
     },
     {
       "name": "portfolio",
@@ -871,64 +899,8 @@
       "updatedAt": "2025-05-19T17:25:59Z"
     },
     {
-      "name": "devops",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/devops",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "public",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2024-04-14T20:54:45Z"
-    },
-    {
-      "name": "omegl",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/omegl",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "public",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2024-04-14T20:43:03Z"
-    },
-    {
-      "name": "omegle",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/omegle",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "public",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2024-04-14T20:39:15Z"
-    },
-    {
-      "name": "java-learn",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/java-learn",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "public",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2024-02-19T08:43:46Z"
-    },
-    {
       "name": "testrepo",
-      "description": null,
+      "description": "its a markdown file in this repository",
       "url": "https://github.com/Aditimehra0298/testrepo",
       "homepage": null,
       "language": "Jupyter Notebook",
@@ -939,62 +911,6 @@
       "archived": false,
       "fork": false,
       "updatedAt": "2023-06-21T20:56:45Z"
-    },
-    {
-      "name": "bootstrap",
-      "description": "front end web development with bootstrap",
-      "url": "https://github.com/Aditimehra0298/bootstrap",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "public",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2022-07-11T19:25:12Z"
-    },
-    {
-      "name": "test1",
-      "description": "test respo",
-      "url": "https://github.com/Aditimehra0298/test1",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "public",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2022-07-10T18:08:50Z"
-    },
-    {
-      "name": "git",
-      "description": null,
-      "url": "https://github.com/Aditimehra0298/git",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "public",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2022-07-10T16:53:16Z"
-    },
-    {
-      "name": "test",
-      "description": "test repo",
-      "url": "https://github.com/Aditimehra0298/test",
-      "homepage": null,
-      "language": null,
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "visibility": "public",
-      "archived": false,
-      "fork": false,
-      "updatedAt": "2022-07-10T16:43:23Z"
     },
     {
       "name": "datasets",

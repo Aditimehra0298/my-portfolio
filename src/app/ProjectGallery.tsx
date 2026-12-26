@@ -129,9 +129,7 @@ export default function ProjectGallery({ projects }: { projects: Project[] }) {
               {project.language && <span className="language">{project.language}</span>}
             </div>
             <h2>{project.name}</h2>
-            <p className="description">
-              {project.description || "No description provided."}
-            </p>
+            {project.description && <p className="description">{project.description}</p>}
             {project.topics.length > 0 && (
               <div className="topics" aria-label="Technologies">
                 {project.topics.slice(0, 5).map((topic) => (
