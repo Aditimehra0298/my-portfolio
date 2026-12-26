@@ -399,7 +399,13 @@ main {
 }
 .resume-heading h2 span { color: var(--accent); font-style: italic; }
 .profile-section { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: clamp(40px, 9vw, 130px); align-items: center; }
-.profile-content > p { margin: 0; color: #afb0a4; font-family: var(--serif); font-size: clamp(1.13rem, 1.7vw, 1.45rem); line-height: 1.7; }
+.profile-content { display: grid; grid-template-columns: minmax(130px, 0.52fr) 1.48fr; align-items: start; gap: clamp(18px, 3vw, 38px); }
+.profile-photo-frame { position: relative; margin: 4px 0 0; padding: 8px; border: 1px solid rgba(184, 247, 122, 0.25); background: linear-gradient(145deg, rgba(184, 247, 122, 0.1), transparent 55%); }
+.profile-photo-frame::before { position: absolute; z-index: 1; inset: 13px; border: 1px solid rgba(241, 240, 233, 0.16); pointer-events: none; content: ""; }
+.profile-photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 37%; filter: saturate(0.82); transition: filter 250ms ease, transform 500ms ease; }
+.profile-photo-frame:hover .profile-photo { filter: saturate(1); transform: scale(1.025); }
+.profile-photo-frame figcaption { padding: 10px 2px 2px; color: #929587; font-family: monospace; font-size: 0.5rem; letter-spacing: 0.08em; }
+.profile-copy > p { margin: 0; color: #afb0a4; font-family: var(--serif); font-size: clamp(1.05rem, 1.45vw, 1.27rem); line-height: 1.7; }
 .profile-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 17px; margin-top: 28px; }
 .profile-facts > div { border-top: 1px solid var(--line); padding-top: 11px; }
 .profile-facts span { color: var(--accent); font-family: monospace; font-size: 0.62rem; }
@@ -517,6 +523,7 @@ main {
   .featured-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .profile-section, .experience-section, .skills-section, .education-section { grid-template-columns: 1fr; gap: 30px; }
   .profile-section { align-items: start; }
+  .profile-content { grid-template-columns: minmax(145px, 0.42fr) 1fr; }
   .education-grid { grid-template-columns: 1fr 1fr; }
   .footer-contact { gap: 14px; }
 }
@@ -542,7 +549,8 @@ main {
   .projects { padding: 72px 0 76px; }
   .resume-section { padding: 70px 0; }
   .resume-heading h2 { font-size: clamp(2.65rem, 10vw, 3.7rem); }
-  .profile-content > p { font-size: 1.08rem; }
+  .profile-content { grid-template-columns: minmax(110px, 0.72fr) 1.28fr; gap: 16px; }
+  .profile-copy > p { font-size: 0.91rem; line-height: 1.65; }
   .profile-facts { gap: 10px; }
   .profile-facts p { font-size: 0.56rem; }
   .featured-grid { grid-template-columns: 1fr; }

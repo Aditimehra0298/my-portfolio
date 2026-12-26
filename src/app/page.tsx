@@ -1,4 +1,5 @@
 import repositoryData from "@/data/repositories.json";
+import Image from "next/image";
 import HeroScene from "./HeroScene";
 import ProjectGallery from "./ProjectGallery";
 
@@ -177,18 +178,31 @@ export default function Home() {
           <h2 id="about-title">Engineering ideas into <span>intelligent products.</span></h2>
         </div>
         <div className="profile-content">
-          <p>
-            AI engineer with approximately two years of experience across
-            software engineering, AI-powered applications, backend development,
-            and intelligent automation. I build API-driven AI applications and
-            data workflows, bringing hands-on experience with Python,
-            TensorFlow, Scikit-learn, LangChain, OpenAI APIs, retrieval-augmented
-            generation, and vector databases.
-          </p>
-          <div className="profile-facts">
-            <div><span>01</span><p>Machine learning & deep learning</p></div>
-            <div><span>02</span><p>LLM applications & AI agents</p></div>
-            <div><span>03</span><p>Backend systems & delivery</p></div>
+          <figure className="profile-photo-frame">
+            <Image
+              src="/aditi-mehra.png"
+              alt="Aditi Mehra"
+              width={460}
+              height={460}
+              className="profile-photo"
+              sizes="(max-width: 640px) 42vw, 180px"
+            />
+            <figcaption>ADITI MEHRA · AI ENGINEER</figcaption>
+          </figure>
+          <div className="profile-copy">
+            <p>
+              AI engineer with approximately two years of experience across
+              software engineering, AI-powered applications, backend development,
+              and intelligent automation. I build API-driven AI applications and
+              data workflows, bringing hands-on experience with Python,
+              TensorFlow, Scikit-learn, LangChain, OpenAI APIs, retrieval-augmented
+              generation, and vector databases.
+            </p>
+            <div className="profile-facts">
+              <div><span>01</span><p>Machine learning & deep learning</p></div>
+              <div><span>02</span><p>LLM applications & AI agents</p></div>
+              <div><span>03</span><p>Backend systems & delivery</p></div>
+            </div>
           </div>
         </div>
       </section>
